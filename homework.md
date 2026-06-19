@@ -15,4 +15,9 @@
 
 # ep 5:
 
--  
+- make a git reposiotry and puch code to github
+- puch code to remote origin
+- learn about .gitiginore
+- why should we put package.json and package-lock.json to the github? is this necessary to put package-lock.json to github? 
+- play with routes and route extensions ex. /hello, / , hello/2
+- 
