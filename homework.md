@@ -20,4 +20,13 @@
 - learn about .gitiginore
 - why should we put package.json and package-lock.json to the github? is this necessary to put package-lock.json to github? 
 - play with routes and route extensions ex. /hello, / , hello/2
-- 
+- order of the route matters a lot
+- install postman app 
+- create workspace -> create collection
+- test api calls    
+- make a  get,post,patch,delete call from postman
+- write logic to handle get,post,patch,put,delete etc and test them on postman
+- explore routing and use of ? , +, (), * in the routes
+- use of regex in routes /a/, /*fly$/
+- reading the query params and reading the dynamic routes
+- read express documentation
